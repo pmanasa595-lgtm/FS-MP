@@ -1,0 +1,40 @@
+<html>
+    <head> 
+        <title> Basic HTML Page </title>
+        <h1> Sample HTML</h1>
+        <p> Each html page can be divided into two portions one is head &nbsp; another one is body . It having a predefined structure  it is used to define ourself and define as tags 
+        it supports all kinds of data it is also a child markup language most of the tags represent in html as ftart and end tags and pree it is not consider as paragrah it will display only what we type in screen
+        </p>
+        <h3> A bout us:</h3>
+        <pree>it is a predefined structure em tag represent as itally words and i also like that only</pree>
+        <b> Kumar</b>
+        <strong> Manasa</strong>
+        <strong> <i> Manasa</strong></i>
+        <b><em> Manasa</b></em>
+        <u> html page</u>
+        <strike> predefined structure</strike>
+        <br/>
+        <br/>
+         <table>
+            <tr> 
+                <td>1</td>
+            <td>Manasaa</td>
+            <td>addrress</td>
+            </tr>
+        <table border ="1">
+            <lable><u>fruits</u></lable>
+            <ol>
+                <li>APPLE</li>
+                <li>Mango</li>
+                <li>Bananna</li>
+            </ol>
+            <br/>
+            <br/>
+            <lable><u>Vehgetables:</u></lable>
+            <ul>
+                <li>Tomato</li>
+                <li> Potato</li>
+                <li>Brinjal</li>
+            </ul>
+            <ol type = "A">
+                <ul type ="1">

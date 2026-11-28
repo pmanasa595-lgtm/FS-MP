@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Campus Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header with Logo, Navigation, and Theme Toggle -->
+  <header class="site-header">
+    <div class="header-container">
+      <div class="brand">
+        <span class="logo-icon" aria-hidden="true">🎓</span>
+        <h1>Apex University</h1>
+      </div>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#clubs">Clubs</a></li>
+          <li><a href="#services">Services</a></li>
+        </ul>
+      </nav>
+
+      <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
+        <span class="theme-icon">🌙</span>
+        <span class="theme-text">Dark Mode</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Dashboard Section -->
+  <main id="home" class="dashboard">
+    <div class="dashboard-intro">
+      <h2>Smart Campus Dashboard</h2>
+      <p>Real-time updates on campus life, student clubs, and university services.</p>
+    </div>
+
+    <section class="dashboard-grid" aria-label="Campus Overview Cards">
+      
+      <!-- Card 1: Campus Events -->
+      <div class="card-wrapper">
+        <article id="events" class="card">
+          <div class="card-media">📅</div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Campus Events</h3>
+              <span class="badge">3 Upcoming</span>
+            </div>
+            <ul class="item-list">
+              <li><strong>Tech Hackathon 2026</strong> – Fri, 10:00 AM (Main Auditorium)</li>
+              <li><strong>Annual Cultural Fest</strong> – Sat, 5:00 PM (Open Arena)</li>
+              <li><strong>AI Research Seminar</strong> – Mon, 2:00 PM (Block C)</li>
+            </ul>
+            <button class="action-btn">View All Events</button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Card 2: Student Clubs -->
+      <div class="card-wrapper">
+        <article id="clubs" class="card">
+          <div class="card-media">🚀</div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Student Clubs</h3>
+              <span class="badge">Active</span>
+            </div>
+            <p>Join student-led communities in robotics, debate, music, and open-source coding.</p>
+            <label class="bookmark-toggle">
+              <input type="checkbox" class="pin-checkbox" />
+              <span>Pin this card to top priority</span>
+            </label>
+            <button class="action-btn">Explore Clubs</button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Card 3: Announcements (Contains .urgent element for :has() demo) -->
+      <div class="card-wrapper">
+        <article class="card">
+          <div class="card-media">📢</div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Announcements</h3>
+              <span class="badge urgent">Urgent Notice</span>
+            </div>
+            <p><strong>Exam Schedule Released:</strong> Mid-semester practical exams begin next Monday. Check your student portal for lab slots.</p>
+            <button class="action-btn">Read Notices</button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Card 4: Campus Services -->
+      <div class="card-wrapper">
+        <article id="services" class="card">
+          <div class="card-media">🏛️</div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Campus Services</h3>
+              <span class="badge">Open Now</span>
+            </div>
+            <ul class="item-list">
+              <li><strong>Central Library:</strong> Open until 11:00 PM</li>
+              <li><strong>Campus Shuttle:</strong> Next bus in 8 mins</li>
+              <li><strong>Health Center:</strong> 24/7 On-Call Support</li>
+            </ul>
+            <button class="action-btn">Access Portal</button>
+          </div>
+        </article>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

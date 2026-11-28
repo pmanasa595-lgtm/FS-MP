@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hospital - Patient Appointment</title>
+<style>
+body{font-family:Arial;max-width:800px;margin:auto;padding:20px}
+header,footer{background:#0d47a1;color:white;padding:15px;text-align:center}
+fieldset{margin:15px 0} label{display:block;margin-top:10px}
+input,select,textarea{width:100%;padding:8px;margin-top:4px}
+button{background:#0d47a1;color:white;padding:10px 20px;border:none}
+</style>
+</head>
+<body>
+<header><h1>City Care Hospital</h1><p>Patient Appointment & Visit Record</p></header>
+<main>
+<form>
+<fieldset><legend>1. Patient Details</legend>
+<label for="name"> FULL NAME*</label><input id="name" type="text" required>
+<label for="age"> Age*</label><input id="age" type="number" min="0" max="120" required>
+<label for="gender"> Gender</label><select id="gender"><option>Male</option><option>Female</option><option>Other</option></select>
+<label for="phone">phone *</label><input id="phone" type="tel" pattern="[0-9]{10}" required>
+</fieldset>
+<fieldset><legend>2. Appointment Details</legend>
+<label for="dept">Department *</label><select id="dept" required><option value="">Select</option><option>Cardiology</option><option>General Medicine</option><option>Pediatrics</option><option>Orthopedics</option></select>
+<label for="doctor">Doctor</label><input id="doctor" type="text">
+<label for="date">Appointment Date *</label><input id="date" type="date" required>
+<label for="time">Time</label><input id="time" type="time">
+</fieldset>
+<fieldset><legend>3. Visit Record</legend>
+<label for="symptoms">Symptoms</label><textarea id="symptoms" rows="3"></textarea>
+<label for="history">Medical History</label><textarea id="history" rows="2"></textarea>
+</fieldset>
+<button type="submit">Book Appointment</button>
+</form>
+</main>
+<footer><p>&copy; 2026 City Care Hospital</p></footer>
+</body>
+</html>

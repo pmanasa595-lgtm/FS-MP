@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Student Activity Portal</title>
+<meta name="description" content="Student activity portal for university events">
+</head>
+<body>
+
+<header>
+<h1>Student Activity Management Portal</h1>
+<p>University Events and Activities</p>
+</header>
+
+<nav>
+<a href="#events">Events</a> |
+<a href="#register">Register</a>
+</nav>
+
+<main>
+<section id="events">
+<h2>Upcoming Events</h2>
+<article>
+<h3>Tech Fest</h3>
+<p>Tech fest lo coding and workshops untayi.</p>
+</article>
+<article>
+<h3>Cultural Fest</h3>
+<p>Dance, music competitions untayi.</p>
+</article>
+</section>
+
+<section>
+<h2>Activities</h2>
+<ul>
+<li>Coding Club</li>
+<li>Sports</li>
+<li>Cultural Club</li>
+</ul>
+</section>
+
+<aside>
+<h3>Notice</h3>
+<p>Registration free. ID card theesuku ravali.</p>
+</aside>
+
+<section id="register">
+<h2>Registration Form</h2>
+<form>
+<label for="name">Name:</label><br>
+<input id="name" name="name" type="text" placeholder="Enter name"><br><br>
+
+<label for="email">Email:</label><br>
+<input id="email" name="email" type="email" placeholder="Enter email"><br><br>
+
+<label for="branch">Branch:</label><br>
+<select id="branch" name="branch">
+<option value="">Select Branch</option>
+<option value="cse">CSE</option>
+<option value="ece">ECE</option>
+<option value="eee">EEE</option>
+<option value="mech">Mech</option>
+</select><br><br>
+
+<label>Gender:</label><br>
+<input id="male" name="gender" type="radio" value="male">
+<label for="male">Male</label>
+<input id="female" name="gender" type="radio" value="female">
+<label for="female">Female</label><br><br>
+
+<label>Interested:</label><br>
+<input id="techfest" name="techfest" type="checkbox">
+<label for="techfest">Tech Fest</label>
+<input id="cultural" name="cultural" type="checkbox">
+<label for="cultural">Cultural</label>
+<input id="sports" name="sports" type="checkbox">
+<label for="sports">Sports</label><br><br>
+
+<label for="message">Why do you want to join?</label><br>
+<textarea id="message" name="message" rows="3" cols="30" placeholder="Write here"></textarea><br><br>
+
+<button type="submit">Submit</button>
+</form>
+</section>
+</main>
+
+<footer>
+<p>© 2026 Student Activity Portal</p>
+</footer>
+
+</body>
+</html>
